@@ -43,8 +43,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={cn("h-full", "antialiased", geistSans.variable, geistMono.variable, "font-mono", jetbrainsMono.variable)}
     >
       <body className="theme-opera min-h-full flex flex-col items-center bg-black text-white font-sans overflow-x-hidden" cz-shortcut-listen="true">
-        <div className="fixed inset-0 h-screen w-screen overflow-hidden">
-          <ColorBends
+        <div className="fixed inset-0 h-screen w-screen overflow-hidden" id="background">
+          {/* <ColorBends
             colors={["#ec003f", "#ec003f", "#ec003f"]} // Opera theme
             // colors={["#7008e7", "#7008e7", "#7008e7"]} // Irumi purple theme
             speed={0.2}
@@ -56,7 +56,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             intensity={2}
             autoRotate={1}
             className="animate-fade-in animate-duration-750"
-          />
+          /> */}
         </div>
         <header className="glass-element border-t-0 border-l-0 border-r-0 rounded-none fixed top-0 w-full h-18 flex justify-between gap-x-4 sm:gap-x-10 items-center z-50 font-bold px-2 sm:px-8">
           <a href="/" className="flex gap-x-3 items-center justify-center p-2 rounded-lg red-background-swipe shrink-0 text-sm sm:text-base">
