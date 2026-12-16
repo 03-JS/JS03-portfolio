@@ -12,8 +12,8 @@ const MotionLink = motion.create(Link);
 export default function Home() {
   return (
     <>
-      <section id="home" className="flex items-center gap-x-6 max-w-[85%] h-screen">
-        <div className="glass-card p-6 w-fit max-w-[20%] overflow-hidden h-fit flex flex-col items-center justify-center gap-x-8 animate-fade-in-up animate-duration-1000">
+      <section id="home" className="flex items-center gap-x-6 max-w-[85%] h-[80vh]">
+        <div className="glass-card p-6 w-fit max-w-[20%] overflow-hidden h-full flex flex-col items-center justify-center gap-x-8 animate-fade-in-up animate-duration-1000">
           <Tooltip>
             <TooltipTrigger><Link href="https://x.com/osamun24" target="_blank"><img src="https://avatars.githubusercontent.com/u/107844615?v=4" className="border-2 border-white/20 rounded-4xl w-44 lg:w-54 3xl:w-64 transition-all duration-400 hover:ring-2 active:ring-2 hover:ring-(--accent-gradient-to) active:ring-(--accent-gradient-to) hover:shadow-[0px_0px_25px_var(--accent-gradient-to)] active:shadow-[0px_0px_25px_var(--accent-gradient-to)] hover:border-black active:border-black" /></Link></TooltipTrigger>
             <TooltipContent className="rounded-lg font-bold text-sm" side="bottom" sideOffset={12}>
@@ -93,7 +93,7 @@ export default function Home() {
             </Tooltip>
           </div>
         </div>
-        <div className="glass-card p-6 w-fit max-w-6xl overflow-hidden 3xl:overflow-auto h-fit flex flex-col gap-x-8 animate-fade-in-up animate-duration-1000">
+        <div className="glass-card p-6 w-fit max-w-6xl overflow-auto h-full max-h-full flex flex-col gap-x-8 animate-fade-in-up animate-duration-1000">
           <div>
             <p className="text-2xl font-bold text-center lg:text-left">
               About me
@@ -108,10 +108,60 @@ export default function Home() {
             <p className="mt-3 text-white/80 text-sm 3xl:text-base">
               And last but not least, I have a <Link href="https://www.youtube.com/@JS03" target="_blank" className=" text-blue-500 font-bold hover:text-(--accent-gradient-to) active:text-(--accent-gradient-to) red-underline">YouTube channel</Link> with over 2.7k subscribers in which I occasionally upload content related to things I like, such as Minecraft shader comparisons or showcases or DOOM soundtrack game rips that I have made in my free time.
             </p>
+            <p className="text-2xl font-bold text-center lg:text-left mt-3">
+              Projects
+            </p>
+            <div id="projectList" className="glass-card gap-3 overflow-auto scroll-smooth w-full h-full p-6 bg-black/25 rounded-2xl">
+              <div className="project">
+                <img src="/VEGA_icon.png" className="w-32 h-32 rounded-xl" />
+                <div className="flex flex-col gap-y-3 lg:max-3xl:flex-1">
+                  <div className="flex gap-x-[0.35rem] items-center">
+                    <img src="/lethal_icon.jpg" alt="" className="w-6 h-6 rounded-sm" />
+                    <span className="text-white/60 text-xs">Lethal Company mod</span>
+                  </div>
+                  <p className="font-bold text-xl">LC-VEGA</p>
+                  <p className="text-white/80 text-sm">Adds VEGA, a sentient AI from DOOM (2016) and DOOM Eternal, to <span className="font-bold">Lethal Company</span>. The mod uses <span className="font-bold">SpeechRecognitionAPI</span> to implement voice commands with which you can ask VEGA to do almost anything within the game. VEGA is also capable of doing some actions on his own.</p>
+                  <div className="flex gap-3 mt-auto flex-col 3xl:flex-row">
+                    <Link href="https://thunderstore.io/c/lethal-company/p/JS03/LC_VEGA/" target="_blank" className="flex gap-x-2 justify-center items-center bg-[#14B3CB]/20 hover:bg-[#14B3CB]/35 active:bg-[#14B3CB]/35 transition-all duration-400 rounded-sm p-2 3xl:w-fit border border-white/20 text-sm"><img src="/thunderstore_icon.png" className="w-6" />Mod page</Link>
+                    <Link href="https://github.com/03-JS/LC-VEGA" target="_blank" className="flex gap-x-2 justify-center items-center bg-white/10 hover:bg-white/25 active:bg-white/25 transition-all duration-400 rounded-sm p-2 3xl:w-fit border border-white/20 text-sm"><img src="/github-white-icon.webp" className="w-6" />Source code</Link>
+                  </div>
+                </div>
+              </div>
+              <div className="project">
+                <img src="/VEGA_icon.png" className="w-32 h-32 rounded-xl" />
+                <div className="flex flex-col gap-y-3 lg:max-3xl:flex-1">
+                  <div className="flex gap-x-[0.35rem] items-center">
+                    <img src="/lethal_icon.jpg" alt="" className="w-6 h-6 rounded-sm" />
+                    <span className="text-white/60 text-xs">Lethal Company mod</span>
+                  </div>
+                  <p className="font-bold text-xl">LC-VEGA</p>
+                  <p className="text-white/80 text-sm">Adds VEGA, a sentient AI from DOOM (2016) and DOOM Eternal, to <span className="font-bold">Lethal Company</span>. The mod uses <span className="font-bold">SpeechRecognitionAPI</span> to implement voice commands with which you can ask VEGA to do almost anything within the game. VEGA is also capable of doing some actions on his own.</p>
+                  <div className="flex gap-3 mt-auto flex-col 3xl:flex-row">
+                    <Link href="https://thunderstore.io/c/lethal-company/p/JS03/LC_VEGA/" target="_blank" className="flex gap-x-2 justify-center items-center bg-[#14B3CB]/20 hover:bg-[#14B3CB]/35 active:bg-[#14B3CB]/35 transition-all duration-400 rounded-sm p-2 3xl:w-fit border border-white/20 text-sm"><img src="/thunderstore_icon.png" className="w-6" />Mod page</Link>
+                    <Link href="https://github.com/03-JS/LC-VEGA" target="_blank" className="flex gap-x-2 justify-center items-center bg-white/10 hover:bg-white/25 active:bg-white/25 transition-all duration-400 rounded-sm p-2 3xl:w-fit border border-white/20 text-sm"><img src="/github-white-icon.webp" className="w-6" />Source code</Link>
+                  </div>
+                </div>
+              </div>
+              <div className="project">
+                <img src="/VEGA_icon.png" className="w-32 h-32 rounded-xl" />
+                <div className="flex flex-col gap-y-3 lg:max-3xl:flex-1">
+                  <div className="flex gap-x-[0.35rem] items-center">
+                    <img src="/lethal_icon.jpg" alt="" className="w-6 h-6 rounded-sm" />
+                    <span className="text-white/60 text-xs">Lethal Company mod</span>
+                  </div>
+                  <p className="font-bold text-xl">LC-VEGA</p>
+                  <p className="text-white/80 text-sm">Adds VEGA, a sentient AI from DOOM (2016) and DOOM Eternal, to <span className="font-bold">Lethal Company</span>. The mod uses <span className="font-bold">SpeechRecognitionAPI</span> to implement voice commands with which you can ask VEGA to do almost anything within the game. VEGA is also capable of doing some actions on his own.</p>
+                  <div className="flex gap-3 mt-auto flex-col 3xl:flex-row">
+                    <Link href="https://thunderstore.io/c/lethal-company/p/JS03/LC_VEGA/" target="_blank" className="flex gap-x-2 justify-center items-center bg-[#14B3CB]/20 hover:bg-[#14B3CB]/35 active:bg-[#14B3CB]/35 transition-all duration-400 rounded-sm p-2 3xl:w-fit border border-white/20 text-sm"><img src="/thunderstore_icon.png" className="w-6" />Mod page</Link>
+                    <Link href="https://github.com/03-JS/LC-VEGA" target="_blank" className="flex gap-x-2 justify-center items-center bg-white/10 hover:bg-white/25 active:bg-white/25 transition-all duration-400 rounded-sm p-2 3xl:w-fit border border-white/20 text-sm"><img src="/github-white-icon.webp" className="w-6" />Source code</Link>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section >
-      <motion.div className="glass-card w-[85%] flex flex-col gap-y-6"
+      {/* <motion.div className="glass-card w-[85%] flex flex-col gap-y-6"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0 }}
@@ -291,7 +341,7 @@ export default function Home() {
             </div>
           </motion.div>
         </div>
-      </motion.div>
+      </motion.div> */}
     </>
   );
 }
