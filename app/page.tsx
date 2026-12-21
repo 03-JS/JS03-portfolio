@@ -23,20 +23,20 @@ export default function Home() {
                 <p className="text-xs">Opera, from <b><i>Mairimashita! Iruma-kun</i></b> by Osamu Nishi. My favorite character from my favorite manga :)</p>
               </TooltipContent>
             </Tooltip>
-            <span className="font-bold text-3xl 3xl:text-4xl flex justify-center 2xl:justify-start items-center w-full mt-2">JS03</span>
-            <div className="flex mt-1 justify-center 2xl:justify-start items-center w-full gap-x-2 text-xs 3xl:text-sm text-wrap">
+            <span className="font-bold text-3xl 3xl:text-4xl flex justify-center 2xl:justify-start items-center w-full mt-2 2xl:mt-0 3xl:mt-2">JS03</span>
+            <div className="flex mt-1 2xl:mt-0 3xl:mt-1 justify-center 2xl:justify-start items-center w-full gap-x-2 text-xs 3xl:text-sm text-wrap">
               <span className="text-neutral-400">🇪🇸 Spain</span>
               <div className="w-1 h-1 bg-white/35 rounded-full"></div>
               <span className="text-neutral-400">he/him</span>
               <div className="w-1 h-1 bg-white/35 rounded-full"></div>
               <span className="text-neutral-400">28/11/2003</span>
             </div>
-            <div className="flex mt-3 justify-start items-center w-full gap-x-3 mb-4 2xl:mb-6 text-xs 3xl:text-sm text-wrap text-center 2xl:text-left">
+            <div className="flex mt-3 2xl:mt-1 3xl:mt-3 justify-start items-center w-full gap-x-3 mb-4 2xl:mb-0 3xl:mb-6 text-xs 3xl:text-sm text-wrap text-center 2xl:text-left">
               <span className="text-neutral-400">Developing multi-platform open source software on Linux. Currently studying Robotics and Industrial automation.</span>
             </div>
           </div>
           <div className="w-fit 2xl:w-full h-fit flex flex-col items-center">
-            <Link href="https://ko-fi.com/js033" target="_blank" className="mb-4 3xl:mb-5 w-full animate-fade-in-up animate-duration-600 animate-delay-400 flex gap-x-2 justify-center items-center bg-sky-500 shadow-[0px_0px_10px_rgba(0,184,219,1)] hover:shadow-[0px_0px_20px_rgba(0,184,219,1)] hover:scale-103 transition-all duration-400 rounded-sm p-2.5 3xl:p-3 font-bold border border-white/20 text-sm 3xl:text-l"><img src="/kofi_symbol.png" alt="ko-fi icon" className="w-7 3xl:w-9" />Support me on Ko-fi</Link>
+            <Link href="https://ko-fi.com/js033" target="_blank" className="mb-4 2xl:mb-2.5 3xl:mb-5 w-full animate-fade-in-up animate-duration-600 animate-delay-400 flex gap-x-2 justify-center items-center bg-sky-500 shadow-[0px_0px_10px_rgba(0,184,219,1)] hover:shadow-[0px_0px_20px_rgba(0,184,219,1)] hover:scale-103 transition-all duration-400 rounded-sm p-2.5 3xl:p-3 font-bold border border-white/20 text-sm 3xl:text-l"><img src="/kofi_symbol.png" alt="ko-fi icon" className="w-7 3xl:w-9" />Support me on Ko-fi</Link>
             <div className="w-full flex justify-between mb-3">
               <Tooltip>
                 <Link href="https://github.com/03-JS" target="_blank"><TooltipTrigger className="animate-fade-in-up animate-duration-600 animate-delay-500 cursor-pointer button social-button bg-white/15 github-background-swipe w-fit p-2.5 3xl:p-3 transition-all duration-400"><img className="w-7 3xl:w-8" src="/github-white-icon.webp" alt="github icon" /></TooltipTrigger></Link>
@@ -100,17 +100,17 @@ export default function Home() {
           </div>
         </div>
         <div className="glass-card p-6 w-fit 2xl:max-w-6xl max-w-[85%] h-fit 2xl:h-full flex flex-col gap-x-8 animate-fade-in-up animate-duration-1000 animate-delay-500 mb-4 2xl:mb-0">
-          <p className="text-2xl font-bold text-center lg:text-left">
+          <p className="text-2xl font-bold text-center 2xl:text-left">
             About me
           </p>
           <span className="h-0.5 bg-white/50 w-50%" />
-          <p className="mt-3 text-white/80 text-sm 2xl:text-base">
+          <p className="mt-3 text-white/80 text-sm 2xl:text-base text-center 2xl:text-left">
             I'm a software developer with a passion for gaming, modding and game development. I have been creating content related to video games since 2018, some of which has been downloaded and/or viewed by millions of people around the world!
           </p>
-          <p className="mt-3 text-white/80 text-sm 2xl:text-base">
+          <p className="mt-3 text-white/80 text-sm 2xl:text-base text-center 2xl:text-left">
             I have also made a couple of games in my free time using the <span className="font-bold">Godot</span> and <span className="font-bold">Unity</span> game engines, which you can check out below.
           </p>
-          <p className="mt-3 text-white/80 text-sm 2xl:text-base">
+          <p className="mt-3 text-white/80 text-sm 2xl:text-base text-center 2xl:text-left">
             And last but not least, I have a <Link href="https://www.youtube.com/@JS03" target="_blank" className=" text-sky-500 font-bold hover:text-rose-500 red-underline">YouTube channel</Link> with over 2.7k subscribers in which I occasionally upload content related to things I like, such as Minecraft shader comparisons or showcases or DOOM soundtrack game rips that I have made in my free time.
           </p>
           <p className="text-2xl font-bold text-center lg:text-left mt-3">

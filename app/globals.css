@@ -141,7 +141,7 @@
   }
 
   .glass-card {
-    @apply backdrop-blur-lg backdrop-saturate-200 border border-white/15 rounded-2xl p-6;
+    @apply backdrop-blur-lg backdrop-saturate-200 border border-white/15 rounded-2xl p-6 2xl:pb-0 2xl:pt-0 3xl:p-6;
   }
 
   .button {
