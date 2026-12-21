@@ -244,7 +244,7 @@ export default function Home() {
                 </div>
                 <p className="font-bold text-xl">Extra Enchantments & Curses</p>
                 <p className="text-white/80 text-sm">Prevents the current power level of a moon from going down when an enemy dies.</p>
-                <div className="flex gap-3 mt-auto flex-col 3xl:flex-row">
+                <div className="flex gap-3 mt-auto flex-col 2xl:flex-row">
                   <Link href="https://modrinth.com/mod/extra-enchantments-and-curses" target="_blank" className="flex gap-x-2 justify-center items-center bg-[#1bd96a]/30 modrinth-background-swipe button transition-all duration-400 rounded-sm p-2 3xl:w-fit border border-white/20 text-sm"><img src="/Modrinth_Logo.webp" className="w-6" />Modrinth page</Link>
                   <Link href="https://www.curseforge.com/minecraft/mc-mods/extra-enchantments-and-curses" target="_blank" className="flex gap-x-2 justify-center items-center bg-[#FF784D]/30 curseforge-background-swipe button transition-all duration-400 rounded-sm p-2 3xl:w-fit border border-white/20 text-sm"><img src="/CurseForge_icon.svg" className="w-6" />CurseForge page</Link>
                   <Link href="https://github.com/03-JS/Extra-Enchantments-and-Curses" target="_blank" className="flex gap-x-2 justify-center items-center bg-white/20 github-background-swipe button transition-all duration-400 rounded-sm p-2 3xl:w-fit border border-white/20 text-sm"><img src="/github-white-icon.webp" className="w-6" />Source code</Link>
