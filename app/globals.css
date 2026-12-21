@@ -153,51 +153,55 @@
   }
 
   .project {
-    @apply flex justify-center items-center h-full gap-6 rounded-xl p-3 shadow-[0px_0px_10px_rgba(0,0,0,0.7)] hover:bg-white/5 transition-all duration-400 ease-out;
+    @apply flex justify-center items-center w-full h-full gap-6 rounded-xl p-3 3xl:shadow-[0px_0px_10px_rgba(0,0,0,0.7)] hover:bg-white/5 transition-all duration-400 ease-out;
   }
 
   .red-underline {
-    @apply bg-bottom-left bg-linear-to-r from-red-800 to-rose-500 bg-size-[0%_2px] bg-no-repeat hover:bg-size-[100%_2px] active:bg-size-[100%_2px] transition-all duration-400 ease-out;
+    @apply bg-bottom-left bg-linear-to-r from-red-800 to-rose-500 bg-size-[0%_2px] bg-no-repeat hover:bg-size-[100%_2px] transition-all duration-400 ease-out;
   }
 
   .red-background-swipe {
-    @apply pointer-events-auto bg-linear-to-r from-(--accent-gradient-from) to-(--accent-gradient-to) bg-size-[0%_100%] bg-no-repeat hover:bg-size-[100%_100%] active:bg-size-[100%_100%] transition-all duration-400 ease-out;
+    @apply pointer-events-auto bg-linear-to-r from-(--accent-gradient-from) to-(--accent-gradient-to) bg-size-[0%_100%] bg-no-repeat hover:bg-size-[100%_100%] transition-all duration-400 ease-out;
   }
 
   .github-background-swipe {
-    @apply pointer-events-auto bg-linear-to-r from-white to-white bg-size-[0%_100%] bg-no-repeat hover:bg-size-[100%_100%] active:bg-size-[100%_100%] hover:*:invert hover:text-black transition-all duration-400 ease-out;
+    @apply pointer-events-auto bg-linear-to-r from-white to-white bg-size-[0%_100%] bg-no-repeat hover:bg-size-[100%_100%] hover:*:invert hover:text-black transition-all duration-400 ease-out;
   }
 
   .modrinth-background-swipe {
-    @apply pointer-events-auto bg-linear-to-r from-[#1bd96a] to-[#1bd96a] bg-size-[0%_100%] bg-no-repeat hover:bg-size-[100%_100%] active:bg-size-[100%_100%] hover:*:brightness-0 hover:*:invert hover:*:drop-shadow-[0px_0px_3px_rgba(0,0,0,1)] transition-all duration-400 ease-out;
+    @apply pointer-events-auto bg-linear-to-r from-[#1bd96a] to-[#1bd96a] bg-size-[0%_100%] bg-no-repeat hover:bg-size-[100%_100%] hover:*:brightness-0 hover:*:invert hover:*:drop-shadow-[0px_0px_3px_rgba(0,0,0,1)] transition-all duration-400 ease-out;
   }
 
   .curseforge-background-swipe {
-    @apply pointer-events-auto bg-linear-to-r from-[#FF784D] to-[#FF784D] bg-size-[0%_100%] bg-no-repeat hover:bg-size-[100%_100%] active:bg-size-[100%_100%] hover:*:brightness-0 hover:*:invert hover:*:drop-shadow-[0px_0px_3px_rgba(0,0,0,1)] transition-all duration-400 ease-out;
+    @apply pointer-events-auto bg-linear-to-r from-[#FF784D] to-[#FF784D] bg-size-[0%_100%] bg-no-repeat hover:bg-size-[100%_100%] hover:*:brightness-0 hover:*:invert hover:*:drop-shadow-[0px_0px_3px_rgba(0,0,0,1)] transition-all duration-400 ease-out;
   }
 
   .thunderstore-background-swipe {
-    @apply pointer-events-auto bg-linear-to-r from-[#14B3CB] to-[#14B3CB] bg-size-[0%_100%] bg-no-repeat hover:bg-size-[100%_100%] active:bg-size-[100%_100%] hover:*:brightness-0 hover:*:invert hover:*:drop-shadow-[0px_0px_3px_rgba(0,0,0,1)] transition-all duration-400 ease-out;
+    @apply pointer-events-auto bg-linear-to-r from-[#14B3CB] to-[#14B3CB] bg-size-[0%_100%] bg-no-repeat hover:bg-size-[100%_100%] hover:*:brightness-0 hover:*:invert hover:*:drop-shadow-[0px_0px_3px_rgba(0,0,0,1)] transition-all duration-400 ease-out;
   }
 
   .itch-background-swipe {
-    @apply pointer-events-auto bg-linear-to-r from-[#FA5252] to-[#FA5252] bg-size-[0%_100%] bg-no-repeat hover:bg-size-[100%_100%] active:bg-size-[100%_100%] hover:*:brightness-0 hover:*:invert hover:*:drop-shadow-[0px_0px_3px_rgba(0,0,0,1)] transition-all duration-400 ease-out;
+    @apply pointer-events-auto bg-linear-to-r from-[#FA5252] to-[#FA5252] bg-size-[0%_100%] bg-no-repeat hover:bg-size-[100%_100%] hover:*:brightness-0 hover:*:invert hover:*:drop-shadow-[0px_0px_3px_rgba(0,0,0,1)] transition-all duration-400 ease-out;
   }
 
   .gjolt-background-swipe {
-    @apply pointer-events-auto bg-linear-to-r from-[#2F7F6F] to-[#2F7F6F] bg-size-[0%_100%] bg-no-repeat hover:bg-size-[100%_100%] active:bg-size-[100%_100%] transition-all duration-400 ease-out;
+    @apply pointer-events-auto bg-linear-to-r from-[#2F7F6F] to-[#2F7F6F] bg-size-[0%_100%] bg-no-repeat hover:bg-size-[100%_100%] transition-all duration-400 ease-out;
   }
 
   .youtube-background-swipe {
-    @apply pointer-events-auto bg-linear-to-r from-red-600 to-rose-500 bg-size-[0%_100%] bg-no-repeat hover:bg-size-[100%_100%] active:bg-size-[100%_100%] hover:*:drop-shadow-[0px_0px_3px_rgba(0,0,0,1)] transition-all duration-400 ease-out;
+    @apply pointer-events-auto bg-linear-to-r from-red-600 to-rose-500 bg-size-[0%_100%] bg-no-repeat hover:bg-size-[100%_100%] hover:*:drop-shadow-[0px_0px_3px_rgba(0,0,0,1)] transition-all duration-400 ease-out;
   }
 
   .discord-background-swipe {
-    @apply pointer-events-auto bg-linear-to-r from-[#5665ED] to-[#5665ED] bg-size-[0%_100%] bg-no-repeat hover:bg-size-[100%_100%] active:bg-size-[100%_100%] hover:*:drop-shadow-[0px_0px_3px_rgba(0,0,0,1)] transition-all duration-400 ease-out;
+    @apply pointer-events-auto bg-linear-to-r from-[#5665ED] to-[#5665ED] bg-size-[0%_100%] bg-no-repeat hover:bg-size-[100%_100%] hover:*:drop-shadow-[0px_0px_3px_rgba(0,0,0,1)] transition-all duration-400 ease-out;
   }
 
   .steam-background-swipe {
-    @apply pointer-events-auto bg-linear-to-r from-[#136295] to-[#136295] bg-size-[0%_100%] bg-no-repeat hover:bg-size-[100%_100%] active:bg-size-[100%_100%] hover:*:drop-shadow-[0px_0px_3px_rgba(0,0,0,1)] transition-all duration-400 ease-out;
+    @apply pointer-events-auto bg-linear-to-r from-[#136295] to-[#136295] bg-size-[0%_100%] bg-no-repeat hover:bg-size-[100%_100%] hover:*:drop-shadow-[0px_0px_3px_rgba(0,0,0,1)] transition-all duration-400 ease-out;
+  }
+
+  .scrollable {
+    @apply scrollbar-track-white/0 scrollbar-thumb-white scrollbar-thin;
   }
 }
 
