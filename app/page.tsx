@@ -13,7 +13,7 @@ export default function Home() {
   return (
     <>
       <section id="home" className="flex flex-col 2xl:flex-row items-center 2xl:items-start justify-center gap-x-6 gap-y-6 2xl:gap-y-0 w-100% h-auto 2xl:h-[80vh] mt-4 2xl:mt-0">
-        <div className="glass-card w-full 2xl:w-fit 2xl:max-w-[16%] max-w-[85%] overflow-hidden scrollable h-full 4xl:h-fit flex flex-col items-center justify-evenly gap-x-8 animate-fade-in-up animate-duration-1000">
+        <div className="glass-card w-full 2xl:w-fit 2xl:max-w-[16%] max-w-[85%] overflow-hidden h-full 4xl:h-fit flex flex-col items-center justify-evenly gap-x-8 animate-fade-in-up animate-duration-1000">
           <div className="md:w-[25vw] sm:2xl:w-full h-fit flex flex-col items-center">
             <Tooltip>
               <TooltipTrigger className="flex items-center justify-center p-px rounded-full bg-linear-to-b bg-no-repeat from-red-950 to-rose-600 bg-size-[100%_0%] shadow-[0px_0px_14px_rgba(0,0,0,0.5)] hover:bg-size-[100%_100%] hover:scale-103 hover:shadow-[0px_0px_20px_rgba(236,0,63,1)] transition-all duration-500">
@@ -117,7 +117,7 @@ export default function Home() {
             Projects
           </p>
           <span className="h-0.5 bg-white/50 w-50% mb-1" />
-          <div id="projectList" className="overflow-scroll scrollable w-full h-full flex flex-col justify-center items-center 2xl:grid 2xl:grid-cols-2 gap-3 md:pb-6 pt-4 md:pt-6 2xl:pr-3 2xl:pl-3 md:mask-fade-y">
+          <div id="projectList" className="overflow-scroll overflow-x-hidden scrollable w-full h-full flex flex-col justify-center items-center 2xl:grid 2xl:grid-cols-2 gap-3 md:pb-6 pt-4 md:pt-6 2xl:pr-3 2xl:pl-3 md:mask-fade-y">
             <div className="project bg-linear-330 from-sky-500/60 to-indigo-600/10 to-60% max-2xl:flex max-2xl:flex-col">
               <img src="/VEGA_icon.png" className="w-32 h-32 rounded-xl shadow-[0px_0px_7px_rgba(0,0,0,0.5)]" />
               <div className="flex flex-col gap-y-3 flex-1">
