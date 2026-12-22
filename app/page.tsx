@@ -36,7 +36,7 @@ export default function Home() {
             </div>
           </div>
           <div className="w-fit 2xl:w-full h-fit flex flex-col items-center">
-            <Link href="https://ko-fi.com/js033" target="_blank" className="mb-4 2xl:mb-2.5 3xl:mb-5 w-full animate-fade-in-up animate-duration-600 animate-delay-400 flex gap-x-2 justify-center items-center bg-sky-500 shadow-[0px_0px_10px_rgba(0,184,219,1)] hover:shadow-[0px_0px_20px_rgba(0,184,219,1)] hover:scale-103 transition-all duration-400 rounded-sm p-2.5 3xl:p-3 font-bold border border-white/20 text-sm 3xl:text-l"><img src="/kofi_symbol.png" alt="ko-fi icon" className="w-7 3xl:w-9" />Support me on Ko-fi</Link>
+            <Link href="https://ko-fi.com/js033" target="_blank" className="mb-4 2xl:mb-2.5 3xl:mb-5 w-full animate-fade-in-up animate-duration-600 animate-delay-400 flex gap-x-2 justify-center items-center bg-sky-500 shadow-[0px_0px_10px_rgba(0,184,219,1)] hover:shadow-[0px_0px_20px_rgba(0,184,219,1)] hover:scale-103 transition-all duration-400 rounded-sm p-2.5 3xl:p-3 font-bold border border-white/20 text-sm 3xl:text-lg"><img src="/kofi_symbol.png" alt="ko-fi icon" className="w-7 3xl:w-9" />Support me on Ko-fi</Link>
             <div className="w-full flex justify-between mb-3">
               <Tooltip>
                 <Link href="https://github.com/03-JS" target="_blank"><TooltipTrigger className="animate-fade-in-up animate-duration-600 animate-delay-500 cursor-pointer button social-button bg-white/15 github-background-swipe w-fit p-2.5 3xl:p-3 transition-all duration-400"><img className="w-7 3xl:w-8" src="/github-white-icon.webp" alt="github icon" /></TooltipTrigger></Link>
