@@ -9,7 +9,7 @@ This site wasn't created with the intention of being a template or theme, but fo
 
 ## Site preview
 
-![home](https://i.ibb.co/Bkpwmvc/webv2-preview.png)
+![home](https://i.ibb.co/p634JhJK/webv2-preview.png)
 
 ## Tech Stack
 
